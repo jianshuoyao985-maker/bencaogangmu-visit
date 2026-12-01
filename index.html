@@ -1,28 +1,20 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f2e7">
-  <meta name="description" content="循经识本草 · The Herbal Trail">
-  <meta property="og:title" content="循经识本草 · The Herbal Trail">
-  <meta http-equiv="refresh" content="0; url=https://herbal-trail-qico.coatedspark16.chatgpt.site/experience/DEMO-001">
-  <title>循经识本草 · The Herbal Trail</title>
-  <style>
-    :root { color-scheme: light; font-family: system-ui, sans-serif; background: #f6f2e7; color: #173a2d; }
-    body { display: grid; min-height: 100vh; margin: 0; padding: 1.25rem; box-sizing: border-box; place-items: center; }
-    main { width: min(100%, 31rem); border-top: 3px solid #906d38; padding: 3rem 0; text-align: center; }
-    h1 { margin: 0; font-family: Georgia, "Songti SC", SimSun, serif; font-size: clamp(2.4rem, 9vw, 4.5rem); }
-    p { margin: 0.75rem 0 2rem; }
-    a { display: inline-block; padding: 0.8rem 1.4rem; border-radius: 0.4rem; background: #224d38; color: #fffdf8; text-decoration: none; }
-    a:focus-visible { outline: 3px solid #906d38; outline-offset: 4px; }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>循经识本草</h1>
-    <p lang="en">The Herbal Trail</p>
-    <a href="https://herbal-trail-qico.coatedspark16.chatgpt.site/experience/DEMO-001">进入活动 <span lang="en">· Start the experience</span></a>
-  </main>
-</body>
+<html lang="zh-CN" data-pages-demo>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f6f2e7">
+    <meta name="description" content="循经识本草 · A guided encounter with Chinese herbal culture">
+    <title>循经识本草 · The Herbal Trail</title>
+    <link rel="icon" href="./assets/trail-mark.svg" type="image/svg+xml">
+    <link rel="preload" href="./assets/hero.webp" as="image" type="image/webp">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="notice" class="toast" role="status" aria-live="polite" hidden></div>
+    <dialog id="overlay" class="overlay"></dialog>
+    <noscript>请启用 JavaScript 后继续。 Please enable JavaScript to start the trail.</noscript>
+    <script type="module" src="./modules/app.mjs"></script>
+  </body>
 </html>
