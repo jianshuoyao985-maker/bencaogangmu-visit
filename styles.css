@@ -211,6 +211,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--green); }
 .progress-track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-bottom: 19px; }
 .progress-track i { min-height: 5px; border-radius: 10px; background: #e6e2d2; }
 .progress-track .filled { background: #486d54; }
+.demo-shortcuts { margin-bottom: 16px; }
 .station-list { list-style: none; padding: 0; margin: 0 0 13px; }
 .trail-step { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 10px; align-items: center; position: relative; }
 .trail-step:not(:last-child) { margin-bottom: 8px; }
