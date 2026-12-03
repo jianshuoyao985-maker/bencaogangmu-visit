@@ -308,7 +308,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--green); }
 .order-tray small { color: var(--muted); }
 .order-tray button { display: inline-flex; flex: 1; justify-content: space-between; align-items: center; text-align: left; padding: 3px; min-width: 0; min-height: 43px; gap: 4px; border: 0; border-radius: 5px; background: #e4ead9; font-size: .82rem; }
 .order-picture[aria-pressed="true"] { background: var(--green-wash); }
-.order-picture .answer-image { aspect-ratio: 1; object-fit: cover; }
+.order-picture .answer-image { aspect-ratio: 1; object-fit: cover; pointer-events: none; }
 .order-picture, .order-tray button { cursor: grab; }
 .form-tabs { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
 .form-tabs .button { font-size: .86rem; min-height: 44px; }
