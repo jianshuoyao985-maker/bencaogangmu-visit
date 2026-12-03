@@ -302,13 +302,16 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--green); }
 .match-target > span { display: grid; margin-right: auto; }
 .match-target strong { font-size: .86rem; }
 .match-target small { font-size: .77rem; color: var(--muted); }
-.order-tray { list-style: none; padding: 0; margin: 0 0 10px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5px; }
+.order-tray { list-style: none; padding: 0; margin: 10px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
 .order-tray li { min-width: 0; display: flex; align-items: center; gap: 5px; padding: 5px; min-height: 51px; background: #eeeada; border-radius: 7px; }
 .order-tray li > span { margin: 0; flex-shrink: 0; width: 22px; height: 22px; }
 .order-tray small { color: var(--muted); }
 .order-tray button { display: inline-flex; flex: 1; justify-content: space-between; align-items: center; text-align: left; padding: 3px; min-width: 0; min-height: 43px; gap: 4px; border: 0; border-radius: 5px; background: #e4ead9; font-size: .82rem; }
-.order-options, .form-tabs { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
-.form-tabs .button, .order-options .button { font-size: .86rem; min-height: 44px; }
+.order-picture[aria-pressed="true"] { background: var(--green-wash); }
+.order-picture .answer-image { aspect-ratio: 1; object-fit: cover; }
+.order-picture, .order-tray button { cursor: grab; }
+.form-tabs { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
+.form-tabs .button { font-size: .86rem; min-height: 44px; }
 .specimen-lab { display: grid; grid-template-columns: minmax(100px, .8fr) 1.2fr; overflow: hidden; border-radius: 9px; border: 1px solid var(--line); background: #f2ebdb; }
 .lab-image { aspect-ratio: 1.34; background: #e8dac4; }
 .lab-image img { width: 100%; height: 100%; object-fit: contain; }
@@ -615,7 +618,6 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--green); }
   .match-target { padding: 5px; gap: 4px; }
   .match-target img { width: 37px; height: 43px; }
   .match-target > svg { width: 12px; }
-  .order-tray { grid-template-columns: 1fr 1fr; }
   .specimen-lab { grid-template-columns: 1fr; }
   .lab-image { aspect-ratio: 1.75; }
   .growth-list li { grid-template-columns: 20px 36px 1fr; gap: 4px; }
