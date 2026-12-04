@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" role="img" aria-labelledby="title">
+  <title id="title">脉韵素材卡 · Pulse &amp; Rhythm Card</title>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#285949"/>
+      <stop offset="1" stop-color="#15342c"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#b6d3b5" opacity=".17"/>
+    </pattern>
+  </defs>
+  <rect width="360" height="480" fill="url(#paper)"/>
+  <rect x="9" y="9" width="342" height="462" rx="10" fill="none" stroke="#b7c4a4" opacity=".75"/>
+  <path d="M25 55H335M25 297H335M25 368H335M25 434H335" stroke="#b7c4a4" opacity=".52"/>
+  <rect x="25" y="76" width="310" height="126" rx="5" fill="url(#grid)"/>
+  <path d="M25 137h18l8 2 8-11 10 18 10-48 10 51 7-18 9 10h21l8 2 8-12 10 17 10-46 10 50 7-17 9 10h21l8 2 8-11 10 18 10-48 10 51 7-18 9 10h34" fill="none" stroke="#b1e0b8" stroke-width="2"/>
+  <path d="M25 183H111l12-7h69l12-9h69l12-10h50" fill="none" stroke="#edbf79" stroke-width="1.5"/>
+  <g fill="#eff3df" font-family="system-ui, sans-serif">
+    <text x="25" y="35" font-size="12" font-weight="700">循经识本草</text>
+    <text x="25" y="47" font-size="7" letter-spacing="1.1">THE HERBAL TRAIL</text>
+    <text x="335" y="35" text-anchor="end" font-size="11" font-weight="700">第 03 站</text>
+    <text x="335" y="47" text-anchor="end" font-size="7" letter-spacing="1.1">STATION</text>
+    <text x="25" y="224" font-size="9" font-weight="700" letter-spacing="1" fill="#d6e2c4">脉搏成曲  ·  PULSE INTO MUSIC</text>
+    <text x="25" y="262" font-size="32" font-family="serif" font-weight="700">脉韵素材卡</text>
+    <text x="25" y="284" font-size="17" font-family="serif">Pulse &amp; Rhythm Card</text>
+    <text x="25" y="320" font-size="10" font-weight="700">观察线索</text>
+    <text x="25" y="337" font-size="11">看波形的起伏，听节律如何成为旋律。</text>
+    <text x="25" y="353" font-size="9">Watch the waveform and hear its rhythm become music.</text>
+    <text x="25" y="388" font-size="10" font-weight="700">共创灵感</text>
+    <text x="25" y="405" font-size="11">把脉搏曲线转化为作品的边纹。</text>
+    <text x="25" y="421" font-size="9">Trace the waveform as a border for your creation.</text>
+    <text x="25" y="452" font-size="8" letter-spacing="1">演示信号  /  SIMULATED SIGNAL</text>
+  </g>
+</svg>
